@@ -234,6 +234,8 @@ Regarding hyperparameter Scaling Law, parallel strategies, initialization strate
    > Training with optimizer states and activation values also in FP8.
 6. **Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models**. [[paper](https://arxiv.org/abs/2309.13206)]
    > About the Scaling Law of MoE.
+7. **PH Training: Persistent Homology-based Training Monitor for LLMs**. [[code](https://github.com/need-singularity/ph-training)]
+   > Uses topological data analysis to detect overfitting 2 epochs earlier than validation loss. Drop-in PyTorch integration.
 
 ### 2.3 Interpretability
 
