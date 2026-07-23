@@ -212,6 +212,8 @@ The most commonly used training framework is Megatron-LM, which provides a good 
 1. **Deepspeed: System optimizations enable training deep learning models with over 100 billion parameters**. [[code](https://github.com/deepspeedai/DeepSpeed)] [[paper](https://dl.acm.org/doi/10.1145/3394486.3406703)]
    > Zero-redundancy data parallelism
 2. **TorchTitan: One-stop PyTorch native solution for production ready LLM pretraining**. [[code](https://github.com/pytorch/torchtitan)] [[paper](https://openreview.net/forum?id=SFN6Wm7YBI)]
+3. **Charkha: A ~1B Depth-Recurrent Language Model Training Stack for Consumer GPUs**. [[code](https://github.com/RajKVyas/charkha)]
+   > Full-stack pretraining framework for depth-recurrent hybrid models. ~1B params on a single 8GB GPU via gradient checkpointing, chunked CE, and Muon/NormM optimizers. MIT license.
    > Torch-native parallelism based on DTensor
 3. **Flash Linear Attention** [[code](https://github.com/fla-org/flash-linear-attention/tree/main)]
    > Efficient Triton-based implementations for state-of-the-art linear attention models
