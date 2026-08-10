@@ -223,6 +223,8 @@
    > 优化器状态和激活值也为FP8的训练
 6. **Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models**. [[paper](https://arxiv.org/abs/2309.13206)]
    > 关于MoE的Scaling Law
+7. **Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models**. [[code](https://github.com/TIGER-AI-Lab/FIM-Midtraining)] [[resource](https://huggingface.co/collections/TIGER-Lab/fim-midtraining)] [[paper](https://arxiv.org/abs/2607.12463)]
+   > 面向代码智能体基础模型的函数感知 FIM 中期训练方法
 
 ### 2.3 可解释性
 
@@ -401,4 +403,3 @@
 ## 贡献
 
 如果您对于项目内容有建议，欢迎提交 [Issue](https://github.com/RUCAIBox/awesome-llm-pretraining/issues/new) 和 PR，以共同促进大模型的发展。
-

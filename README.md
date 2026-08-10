@@ -234,6 +234,8 @@ Regarding hyperparameter Scaling Law, parallel strategies, initialization strate
    > Training with optimizer states and activation values also in FP8.
 6. **Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models**. [[paper](https://arxiv.org/abs/2309.13206)]
    > About the Scaling Law of MoE.
+7. **Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models**. [[code](https://github.com/TIGER-AI-Lab/FIM-Midtraining)] [[resource](https://huggingface.co/collections/TIGER-Lab/fim-midtraining)] [[paper](https://arxiv.org/abs/2607.12463)]
+   > Function-aware FIM mid-training for coding-agent foundation models.
 
 ### 2.3 Interpretability
 
