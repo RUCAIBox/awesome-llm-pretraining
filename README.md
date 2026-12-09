@@ -234,6 +234,8 @@ Regarding hyperparameter Scaling Law, parallel strategies, initialization strate
    > Training with optimizer states and activation values also in FP8.
 6. **Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models**. [[paper](https://arxiv.org/abs/2309.13206)]
    > About the Scaling Law of MoE.
+7. **Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**. [[paper](https://arxiv.org/abs/2612.12933)]
+   > A study of rotary-attention initialization in sparse MoE pre-training.
 
 ### 2.3 Interpretability
 
